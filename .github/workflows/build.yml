@@ -22,7 +22,7 @@ jobs:
  
       - name: Extract Zyrex source
         run: |
-          unzip ZYREX-CLIENT-UI-FIX-8.zip  -d zyrex
+          unzip ZYREX-CLIENT-UI-FIX-9.zip  -d zyrex
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
